@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm Good shit<br>
+I'm Good IT Professional<br>
 
 
 ## 🌐 Socials:
